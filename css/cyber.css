@@ -1833,7 +1833,8 @@ main > section:last-of-type { padding-bottom: clamp(28px, 3.5vw, 44px); }
 .chip:hover { color: var(--text); border-color: var(--cyan); }
 .chip[aria-pressed="true"] { color: #04070e; background: var(--cyan); border-color: var(--cyan); font-weight: 500; }
 .chip[data-cat="ai-security"][aria-pressed="true"],
-.chip[data-cat="testing-ai"][aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff; }
+.chip[data-cat="testing-ai"][aria-pressed="true"],
+.chip[data-cat="cve"][aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff; }
 .chip .n { opacity: 0.6; margin-left: 6px; }
 
 .post-card.is-hidden { display: none; }
@@ -2300,9 +2301,6 @@ html.lenis, html.lenis body { height: auto; }
   .cve-flip:hover .cve-flip-inner { transform: rotateY(180deg); }
   .cve-flip:hover .cve-back { pointer-events: auto; }
 }
-@media (hover: none) {
-  .cve-hint::before { content: "Tap for details"; }
-}
 @media (max-width: 720px) {
   .cve-rail { grid-auto-columns: 82%; }
   .cve-rail-head { display: grid; grid-template-columns: 1fr auto auto; align-items: end; gap: 4px 8px; }
@@ -2355,21 +2353,52 @@ html.lenis, html.lenis body { height: auto; }
 .hud-card.cyan.flip-back .corner { border-color: var(--cyan); }
 
 .flip-card.is-flipped .flip-inner,
-.flip-card:focus-visible .flip-inner { transform: rotateY(180deg); }
+.flip-card:focus-visible .flip-inner,
+.flip-card:has(:focus-visible) .flip-inner { transform: rotateY(180deg); }
+/* the hidden back face never takes a tap; hover, focus and tap flip it first */
+.flip-card:not(.is-flipped):not(:focus-visible):not(:has(:focus-visible)) .flip-back { pointer-events: none; }
 @media (hover: hover) and (pointer: fine) {
   .flip-card:hover .flip-inner { transform: rotateY(180deg); transition-delay: 0s; }
-}
-@media (hover: none) {
-  .flip-hint::before { content: "Tap for details"; }
+  .flip-card:hover .flip-back { pointer-events: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   .flip-inner, .flip-card:hover .flip-inner, .flip-card.is-flipped .flip-inner, .flip-card:focus-visible .flip-inner { transform: none; transition: none; }
   .flip-back { transform: none; opacity: 0; transition: opacity 0.2s ease; }
   .flip-front { transition: opacity 0.2s ease; }
-  .flip-card.is-flipped .flip-back, .flip-card:focus-visible .flip-back { opacity: 1; }
-  .flip-card.is-flipped .flip-front, .flip-card:focus-visible .flip-front { opacity: 0; }
+  .flip-card.is-flipped .flip-back, .flip-card:focus-visible .flip-back, .flip-card:has(:focus-visible) .flip-back { opacity: 1; }
+  .flip-card.is-flipped .flip-front, .flip-card:focus-visible .flip-front, .flip-card:has(:focus-visible) .flip-front { opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) and (hover: hover) and (pointer: fine) {
   .flip-card:hover .flip-back { opacity: 1; }
   .flip-card:hover .flip-front { opacity: 0; }
 }
+
+/* flip backs that carry a link read top-down, link on the bottom edge */
+.flip-back:has(.card-link) { justify-content: flex-start; }
+.flip-back > .tag + p, .flip-back > .tag + .cve-line { margin-top: 0; }
+
+/* ---------- blog flip cards + pager ---------- */
+.post-flip.is-hidden { display: none; }
+.post-flip .flip-inner { min-height: 0; }
+.post-card.flip-front .post-body .flip-hint { margin-top: auto; padding-top: 6px; }
+.post-card.flip-front .post-body .card-link { margin-top: 14px; align-self: flex-start; }
+.post-card.flip-back .post-body { justify-content: flex-start; }
+.post-card.flip-back .post-back-title { display: block; font-family: var(--font-display); font-size: 1rem; line-height: 1.35; color: #fff; margin: 0 0 12px; }
+.post-card.flip-back .post-body p { color: var(--text); flex: 1; }
+.post-card.flip-back .card-link { align-self: flex-start; }
+
+.blog-pager { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 40px; }
+.blog-pager[hidden] { display: none; }
+.blog-pager .pg {
+  min-width: 44px; height: 44px; padding: 0 14px;
+  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--muted); background: rgba(8, 13, 26, 0.7); border: 1px solid var(--line); cursor: pointer;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+.blog-pager .pg:hover:not([aria-disabled="true"]):not([aria-current]) { color: var(--text); border-color: var(--cyan); }
+.blog-pager .pg[aria-current="page"] { color: #04070e; background: var(--cyan); border-color: var(--cyan); font-weight: 500; cursor: default; }
+.blog-pager .pg[aria-disabled="true"] { opacity: 0.35; cursor: default; }
+.flip-back .cve-line { margin: 0 0 10px; font-size: 0.9rem; line-height: 1.45; }
+.flip-back .cve-line + p:not([class]) { margin-top: 6px; font-size: 0.92rem; color: var(--muted); }
+.post-card.flip-front .post-body h3 { margin-bottom: 14px; }

@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Orbitron:wght@700&display=swap" rel="stylesheet">
-    <link href="/css/cyber.css?v=r44" rel="stylesheet">
+    <link href="/css/cyber.css?v=r45" rel="stylesheet">
     <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -197,39 +197,66 @@
                 </div>
 
                 <div class="grid-3">
-                    <article class="hud-card red" data-reveal>
-                        <span class="corner tl"></span><span class="corner br"></span>
-                        <span class="tag">CVE-2026-124428</span>
-                        <h3>CVE-2026-124428: How a Craft CMS Icon Endpoint Reads Files Off the Server</h3>
-                        <p class="cve-line"><b>Product</b> Craft CMS (craftcms/cms)</p>
-                        <p class="cve-line"><b>Vulnerability class</b> Arbitrary file read, CWE-22 path traversal</p>
-                        <p class="cve-line"><b>Fixed version</b> 5.11.2</p>
-                        <p>Craft CMS's app/icon-svg action passed its icon parameter to a helper that resolved aliases and absolute paths, so any control panel user could read SVG-content files from anywhere on the server. Coordinated disclosure, fixed in 5.11.2.</p>
-                        <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 10 Nov 2026</p>
-                        <a href="/research/cve-2026-124428-craft-cms-icon-svg-arbitrary-file-read/" class="card-link stretch">Read the finding</a>
-                    </article>
-                    <article class="hud-card cyan" data-reveal style="--d:.08s">
-                        <span class="corner tl"></span><span class="corner br"></span>
-                        <span class="tag">CVE-2026-109962</span>
-                        <h3>CVE-2026-109962: When a Froxlor Reseller Can Read the Admin's Server Config</h3>
-                        <p class="cve-line"><b>Product</b> Froxlor server management panel</p>
-                        <p class="cve-line"><b>Vulnerability class</b> Missing authorisation in the API, CWE-285 improper authorisation</p>
-                        <p class="cve-line"><b>Fixed version</b> 2.3.14</p>
-                        <p>Froxlor's MySQL server and cronjob API read commands checked only for an admin-type account, so resellers could read admin-only server configuration that the UI hid from them. Coordinated disclosure, fixed in 2.3.14.</p>
-                        <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 25 Oct 2026</p>
-                        <a href="/research/cve-2026-109962-froxlor-reseller-missing-authorization/" class="card-link stretch">Read the finding</a>
-                    </article>
-                    <article class="hud-card red" data-reveal style="--d:.16s">
-                        <span class="corner tl"></span><span class="corner br"></span>
-                        <span class="tag">CVE-2026-100682</span>
-                        <h3>CVE-2026-100682: How a PWA Icon ZIP Turns a Budibase Builder into Root</h3>
-                        <p class="cve-line"><b>Product</b> Budibase Server</p>
-                        <p class="cve-line"><b>Vulnerability class</b> Arbitrary file write to remote code execution, CWE-22 via unsafe archive extraction</p>
-                        <p class="cve-line"><b>Fixed version</b> 3.45.0</p>
-                        <p>A symlink-following ZIP extraction bug in Budibase's PWA icon upload let a BUILDER-role user write arbitrary files as root and reach remote code execution. Responsibly disclosed 21 Aug 2026, fixed in 3.45.0.</p>
-                        <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 08 Oct 2026</p>
-                        <a href="/research/cve-2026-100682-budibase-arbitrary-file-write-rce/" class="card-link stretch">Read the finding</a>
-                    </article>
+                    <div class="flip-card" data-flip data-reveal>
+                        <div class="flip-inner">
+                            <article class="hud-card red flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag">CVE-2026-124428</span>
+                                <h3>CVE-2026-124428: How a Craft CMS Icon Endpoint Reads Files Off the Server</h3>
+                                <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 10 Nov 2026</p>
+                                <span class="flip-hint" aria-hidden="true"></span>
+                            </article>
+                            <div class="hud-card red flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag" aria-hidden="true">CVE-2026-124428</span>
+                                <p class="cve-line"><b>Product</b> Craft CMS (craftcms/cms)</p>
+                                <p class="cve-line"><b>Vulnerability class</b> Arbitrary file read, CWE-22 path traversal</p>
+                                <p class="cve-line"><b>Fixed version</b> 5.11.2</p>
+                                <p>Craft CMS's app/icon-svg action passed its icon parameter to a helper that resolved aliases and absolute paths, so any control panel user could read SVG-content files from anywhere on the server. Coordinated disclosure, fixed in 5.11.2.</p>
+                                <a href="/research/cve-2026-124428-craft-cms-icon-svg-arbitrary-file-read/" class="card-link stretch">Read the finding</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-flip data-reveal style="--d:.08s">
+                        <div class="flip-inner">
+                            <article class="hud-card cyan flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag">CVE-2026-109962</span>
+                                <h3>CVE-2026-109962: When a Froxlor Reseller Can Read the Admin's Server Config</h3>
+                                <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 25 Oct 2026</p>
+                                <span class="flip-hint" aria-hidden="true"></span>
+                            </article>
+                            <div class="hud-card cyan flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag" aria-hidden="true">CVE-2026-109962</span>
+                                <p class="cve-line"><b>Product</b> Froxlor server management panel</p>
+                                <p class="cve-line"><b>Vulnerability class</b> Missing authorisation in the API, CWE-285 improper authorisation</p>
+                                <p class="cve-line"><b>Fixed version</b> 2.3.14</p>
+                                <p>Froxlor's MySQL server and cronjob API read commands checked only for an admin-type account, so resellers could read admin-only server configuration that the UI hid from them. Coordinated disclosure, fixed in 2.3.14.</p>
+                                <a href="/research/cve-2026-109962-froxlor-reseller-missing-authorization/" class="card-link stretch">Read the finding</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-flip data-reveal style="--d:.16s">
+                        <div class="flip-inner">
+                            <article class="hud-card red flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag">CVE-2026-100682</span>
+                                <h3>CVE-2026-100682: How a PWA Icon ZIP Turns a Budibase Builder into Root</h3>
+                                <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 08 Oct 2026</p>
+                                <span class="flip-hint" aria-hidden="true"></span>
+                            </article>
+                            <div class="hud-card red flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag" aria-hidden="true">CVE-2026-100682</span>
+                                <p class="cve-line"><b>Product</b> Budibase Server</p>
+                                <p class="cve-line"><b>Vulnerability class</b> Arbitrary file write to remote code execution, CWE-22 via unsafe archive extraction</p>
+                                <p class="cve-line"><b>Fixed version</b> 3.45.0</p>
+                                <p>A symlink-following ZIP extraction bug in Budibase's PWA icon upload let a BUILDER-role user write arbitrary files as root and reach remote code execution. Responsibly disclosed 21 Aug 2026, fixed in 3.45.0.</p>
+                                <a href="/research/cve-2026-100682-budibase-arbitrary-file-write-rce/" class="card-link stretch">Read the finding</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- AI security research: add a section here (heading "AI security research", grid-3 of hud-card
@@ -335,8 +362,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
-    <script src="/js/motion.js?v=r44" defer></script>
-    <script src="/js/cyber.js?v=r44" defer></script>
+    <script src="/js/motion.js?v=r45" defer></script>
+    <script src="/js/cyber.js?v=r45" defer></script>
 </body>
 
 </html>
