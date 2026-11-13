@@ -2324,3 +2324,52 @@ html.lenis, html.lenis body { height: auto; }
   .cve-flip:hover .cve-back { opacity: 1; }
   .cve-flip:hover .cve-front { opacity: 0; }
 }
+
+/* ---------- Flip cards (guarantees) ----------
+   Heading + icon on the front, detail on the back. Same triggers as the
+   CVE rail: hover on pointer devices, keyboard focus (card is tabbable),
+   tap on touch (JS toggles .is-flipped), Esc closes. Both faces stay in
+   the DOM so screen readers read the detail without flipping. */
+.flip-card { perspective: 1200px; cursor: pointer; outline: none; }
+.flip-card:focus-visible .flip-face { border-color: var(--cyan); box-shadow: 0 0 0 2px var(--cyan) inset; }
+.flip-inner {
+  position: relative; display: grid; height: 100%; min-height: 250px;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) 0.08s;
+}
+.flip-face { grid-area: 1 / 1; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.flip-card .hud-card:hover { transform: none; }
+.flip-front { justify-content: flex-start; }
+.flip-front h3 { margin-bottom: 0; }
+.flip-hint { margin-top: auto; padding-top: 18px; font-size: 0; }
+.flip-hint::before { content: "Hover for details"; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(219, 230, 255, 0.8); }
+.flip-hint::after { content: " ↻"; font-size: 0.75rem; }
+.hud-card.red .flip-hint::after { color: var(--red); }
+.hud-card.cyan .flip-hint::after { color: var(--cyan); }
+.flip-back { transform: rotateY(180deg); justify-content: center; }
+.flip-back p { color: var(--text); font-size: 1rem; line-height: 1.6; margin: 0; }
+.hud-card.red.flip-back { border-color: rgba(255, 59, 87, 0.45); background: linear-gradient(180deg, rgba(40, 14, 26, 0.7), rgba(9, 15, 30, 0.92)); }
+.hud-card.cyan.flip-back { border-color: rgba(57, 208, 255, 0.45); background: linear-gradient(180deg, rgba(10, 34, 52, 0.7), rgba(9, 15, 30, 0.92)); }
+.flip-back .corner { opacity: 1; }
+.hud-card.red.flip-back .corner { border-color: var(--red); }
+.hud-card.cyan.flip-back .corner { border-color: var(--cyan); }
+
+.flip-card.is-flipped .flip-inner,
+.flip-card:focus-visible .flip-inner { transform: rotateY(180deg); }
+@media (hover: hover) and (pointer: fine) {
+  .flip-card:hover .flip-inner { transform: rotateY(180deg); transition-delay: 0s; }
+}
+@media (hover: none) {
+  .flip-hint::before { content: "Tap for details"; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner, .flip-card:hover .flip-inner, .flip-card.is-flipped .flip-inner, .flip-card:focus-visible .flip-inner { transform: none; transition: none; }
+  .flip-back { transform: none; opacity: 0; transition: opacity 0.2s ease; }
+  .flip-front { transition: opacity 0.2s ease; }
+  .flip-card.is-flipped .flip-back, .flip-card:focus-visible .flip-back { opacity: 1; }
+  .flip-card.is-flipped .flip-front, .flip-card:focus-visible .flip-front { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) and (hover: hover) and (pointer: fine) {
+  .flip-card:hover .flip-back { opacity: 1; }
+  .flip-card:hover .flip-front { opacity: 0; }
+}

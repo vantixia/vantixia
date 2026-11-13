@@ -711,4 +711,19 @@
     window.addEventListener("resize", syncNav);
     syncNav();
   });
+  /* ---------- flip cards (guarantees) ----------
+     Hover and keyboard focus flip them in CSS; on touch a tap toggles
+     .is-flipped, one card open at a time. Esc closes. */
+  var flips = document.querySelectorAll("[data-flip]");
+  flips.forEach(function (card) {
+    card.addEventListener("click", function () {
+      if (finePointer.matches) return;
+      var open = !card.classList.contains("is-flipped");
+      flips.forEach(function (c) { c.classList.remove("is-flipped"); });
+      if (open) card.classList.add("is-flipped");
+    });
+    card.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") { card.classList.remove("is-flipped"); card.blur(); }
+    });
+  });
 })();
