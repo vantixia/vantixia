@@ -5,16 +5,16 @@
     <meta charset="utf-8">
     <title>Vulnerability Research and Published CVEs | Vantixia</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Original findings from Vantixia's own testing: three published CVEs in Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.">
+    <meta name="description" content="Original findings from Vantixia's own testing: seven published CVEs in ToolJet, Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.">
     <meta property="og:site_name" content="Vantixia">
     <meta property="og:locale" content="en_IN">
     <meta property="og:title" content="Vulnerability Research and Published CVEs | Vantixia">
-    <meta property="og:description" content="Original findings from Vantixia's own testing: three published CVEs in Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.">
+    <meta property="og:description" content="Original findings from Vantixia's own testing: seven published CVEs in ToolJet, Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vantixia.in/research/">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Vulnerability Research and Published CVEs | Vantixia">
-    <meta name="twitter:description" content="Original findings from Vantixia's own testing: three published CVEs in Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.">
+    <meta name="twitter:description" content="Original findings from Vantixia's own testing: seven published CVEs in ToolJet, Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.">
     <link rel="canonical" href="https://vantixia.in/research/">
     <link rel="alternate" type="application/rss+xml" title="Vantixia Research" href="/research/feed.xml">
     <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
@@ -30,7 +30,7 @@
     "@type": "CollectionPage",
     "name": "Research",
     "url": "https://vantixia.in/research/",
-    "description": "Original findings from Vantixia's own testing: three published CVEs in Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.",
+    "description": "Original findings from Vantixia's own testing: seven published CVEs in ToolJet, Budibase, Froxlor and Craft CMS, plus new attack paths in GenAI and agentic AI systems.",
     "publisher": {
         "@type": "Organization",
         "@id": "https://vantixia.in/#organization",
@@ -43,18 +43,42 @@
             {
                 "@type": "ListItem",
                 "position": 1,
+                "url": "https://vantixia.in/research/cve-2026-137964-tooljet-release-workflow-command-injection/",
+                "name": "CVE-2026-137964: How a Pull Request Title Became Shell in ToolJet's Release Pipeline"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "url": "https://vantixia.in/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/",
+                "name": "CVE-2026-137963: The Public Key That Signed Every ToolJet Helm Session"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "url": "https://vantixia.in/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/",
+                "name": "CVE-2026-137522: Running ToolJet's Unpublished Queries Without Logging In"
+            },
+            {
+                "@type": "ListItem",
+                "position": 4,
+                "url": "https://vantixia.in/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/",
+                "name": "CVE-2026-137961: How a Budibase Workspace Import Probes, Copies and Deletes Server Paths"
+            },
+            {
+                "@type": "ListItem",
+                "position": 5,
                 "url": "https://vantixia.in/research/cve-2026-124428-craft-cms-icon-svg-arbitrary-file-read/",
                 "name": "CVE-2026-124428: How a Craft CMS Icon Endpoint Reads Files Off the Server"
             },
             {
                 "@type": "ListItem",
-                "position": 2,
+                "position": 6,
                 "url": "https://vantixia.in/research/cve-2026-109962-froxlor-reseller-missing-authorization/",
                 "name": "CVE-2026-109962: When a Froxlor Reseller Can Read the Admin's Server Config"
             },
             {
                 "@type": "ListItem",
-                "position": 3,
+                "position": 7,
                 "url": "https://vantixia.in/research/cve-2026-100682-budibase-arbitrary-file-write-rce/",
                 "name": "CVE-2026-100682: How a PWA Icon ZIP Turns a Budibase Builder into Root"
             }
@@ -125,9 +149,9 @@
                 <p class="sub" data-reveal style="--d:.16s">Original findings from our own work: novel attack paths in GenAI and agentic systems, responsible disclosures, and the tooling we build along the way.</p>
                 <p class="sub" data-reveal style="--d:.24s">Everything here is work we did, not commentary on work other people did. Where a finding affects third-party software, it is disclosed to the vendor first and published only after the disclosure window closes.</p>
                 <p class="price-flag mono" data-reveal style="--d:.32s">
-                    <span class="pf-amount">3 CVEs published</span>
+                    <span class="pf-amount">7 CVEs published</span>
                     <span class="pf-sep" aria-hidden="true">//</span>
-                    <span>Latest: CVE-2026-124428 in Craft CMS</span>
+                    <span>Latest: CVE-2026-137964 in ToolJet</span>
                     <span class="pf-sep" aria-hidden="true">//</span>
                     <a href="#updates">Get them on release</a>
                 </p>
@@ -193,10 +217,90 @@
                 <div class="section-head" data-reveal>
                     <p class="eyebrow"><b>//: 03</b> CVES</p>
                     <h2>CVEs</h2>
-                    <p>Three published CVEs, each found and reported by Rajnish Kumar and disclosed to the vendor before publication. The credits can be checked independently on <a href="https://db.gcve.eu/credits/dreamer1eh" target="_blank" rel="noopener">GCVE</a>.</p>
+                    <p>Seven published CVEs, each found and reported by Rajnish Kumar and disclosed to the vendor before publication. The credits can be checked independently on <a href="https://db.gcve.eu/credits/dreamer1eh" target="_blank" rel="noopener">GCVE</a>.</p>
                 </div>
 
                 <div class="grid-3">
+                    <div class="flip-card" data-flip data-reveal>
+                        <div class="flip-inner">
+                            <article class="hud-card red flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag">CVE-2026-137964</span>
+                                <h3>CVE-2026-137964: How a Pull Request Title Became Shell in ToolJet&#x27;s Release Pipeline</h3>
+                                <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 10 Dec 2026</p>
+                                <span class="flip-hint" aria-hidden="true"></span>
+                            </article>
+                            <div class="hud-card red flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag" aria-hidden="true">CVE-2026-137964</span>
+                                <p class="cve-line"><b>Product</b> ToolJet (GitHub Actions release workflow)</p>
+                                <p class="cve-line"><b>Vulnerability class</b> Command injection via PR title, CWE-94 code injection</p>
+                                <p class="cve-line"><b>Fixed version</b> 3.21.96-LTS</p>
+                                <p>ToolJet&#x27;s release workflow pasted the pull request title into a shell run block, so a merged title executed commands holding a token that could merge into other ToolJet repositories. Coordinated disclosure, fixed in 3.21.96-LTS.</p>
+                                <a href="/research/cve-2026-137964-tooljet-release-workflow-command-injection/" class="card-link stretch">Read the finding</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-flip data-reveal style="--d:.08s">
+                        <div class="flip-inner">
+                            <article class="hud-card cyan flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag">CVE-2026-137963</span>
+                                <h3>CVE-2026-137963: The Public Key That Signed Every ToolJet Helm Session</h3>
+                                <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 10 Dec 2026</p>
+                                <span class="flip-hint" aria-hidden="true"></span>
+                            </article>
+                            <div class="hud-card cyan flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag" aria-hidden="true">CVE-2026-137963</span>
+                                <p class="cve-line"><b>Product</b> ToolJet official Helm chart</p>
+                                <p class="cve-line"><b>Vulnerability class</b> Hard-coded signing and encryption key, CWE-798</p>
+                                <p class="cve-line"><b>Fixed version</b> 3.21.96-LTS</p>
+                                <p>ToolJet&#x27;s Helm chart shipped one public constant as both the JWT signing secret and the encryption master key, so anyone could forge any user&#x27;s session and decrypt stored datasource credentials. Coordinated disclosure, fixed in 3.21.96-LTS.</p>
+                                <a href="/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/" class="card-link stretch">Read the finding</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-flip data-reveal style="--d:.16s">
+                        <div class="flip-inner">
+                            <article class="hud-card red flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag">CVE-2026-137522</span>
+                                <h3>CVE-2026-137522: Running ToolJet&#x27;s Unpublished Queries Without Logging In</h3>
+                                <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 10 Dec 2026</p>
+                                <span class="flip-hint" aria-hidden="true"></span>
+                            </article>
+                            <div class="hud-card red flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag" aria-hidden="true">CVE-2026-137522</span>
+                                <p class="cve-line"><b>Product</b> ToolJet server (QueryAuthGuard)</p>
+                                <p class="cve-line"><b>Vulnerability class</b> Authorization bypass, CWE-863 incorrect authorization</p>
+                                <p class="cve-line"><b>Fixed version</b> 3.21.96-LTS</p>
+                                <p>ToolJet&#x27;s QueryAuthGuard checked whether an app was public but not whether a query belonged to its released version, so unpublished draft queries ran against live datasources without a login. Coordinated disclosure, fixed in 3.21.96-LTS.</p>
+                                <a href="/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/" class="card-link stretch">Read the finding</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-flip data-reveal style="--d:.24s">
+                        <div class="flip-inner">
+                            <article class="hud-card cyan flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag">CVE-2026-137961</span>
+                                <h3>CVE-2026-137961: How a Budibase Workspace Import Probes, Copies and Deletes Server Paths</h3>
+                                <p class="meta mono">Rajnish Kumar <span class="pf-sep" aria-hidden="true">//</span> 10 Dec 2026</p>
+                                <span class="flip-hint" aria-hidden="true"></span>
+                            </article>
+                            <div class="hud-card cyan flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <span class="tag" aria-hidden="true">CVE-2026-137961</span>
+                                <p class="cve-line"><b>Product</b> Budibase Server (workspace import)</p>
+                                <p class="cve-line"><b>Vulnerability class</b> Filesystem oracle and directory deletion, CWE-22 path traversal</p>
+                                <p class="cve-line"><b>Fixed version</b> 3.51.0</p>
+                                <p>Budibase&#x27;s workspace create handler took an internal import path from the request body, giving CREATOR users a filesystem oracle plus copy-then-delete of directories holding db.txt. Coordinated disclosure, fixed in 3.51.0.</p>
+                                <a href="/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/" class="card-link stretch">Read the finding</a>
+                            </div>
+                        </div>
+                    </div>
                     <div class="flip-card" data-flip data-reveal>
                         <div class="flip-inner">
                             <article class="hud-card red flip-face flip-front">

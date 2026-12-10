@@ -100,7 +100,7 @@
                         <p>Rajnish is an offensive security specialist focused on AI and LLM systems, with deep
                             experience in web application and API security. He has spent 4+ years in offensive security
                             and delivered 200+ security engagements in prior roles. He holds 9 offensive security
-                            certifications, has published three CVEs, and has been recognised in 10+ vendor halls of
+                            certifications, has published seven CVEs, and has been recognised in 10+ vendor halls of
                             fame.</p>
                         <div class="founder-links">
                         <a class="founder-link" href="https://www.linkedin.com/in/rajnish-kumar-eh/" target="_blank" rel="noopener" aria-label="View Rajnish Kumar's profile on LinkedIn"><svg class="icn" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span>View LinkedIn profile</span></a>
@@ -120,7 +120,7 @@
                             <div class="lbl">Offensive security certifications</div>
                         </div>
                         <div class="stat-cell">
-                            <div class="num"><span data-count="3">3</span></div>
+                            <div class="num"><span data-count="7">7</span></div>
                             <div class="lbl"><a href="https://db.gcve.eu/credits/dreamer1eh" target="_blank" rel="noopener">Published CVEs</a></div>
                         </div>
                         <div class="stat-cell">
@@ -157,7 +157,7 @@
                     <div class="cve-rail-head">
                         <div>
                             <span class="tag">CVE</span>
-                            <h3>Three published CVEs</h3>
+                            <h3>Seven published CVEs</h3>
                         </div>
                         <div class="cve-rail-tools">
                             <a href="https://db.gcve.eu/credits/dreamer1eh" target="_blank" rel="noopener" class="card-link">Verify on GCVE</a>
@@ -223,6 +223,86 @@
                                     <p>The app/icon-svg action resolved aliases and absolute paths, so any control panel user could read SVG-content files from anywhere on the server.</p>
                                     <p class="cve-chips" aria-hidden="true"><span>Fixed in 5.11.2</span><span>CWE-22</span></p>
                                     <a href="/research/cve-2026-124428-craft-cms-icon-svg-arbitrary-file-read/" class="card-link">Read the Craft CMS write-up</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="cve-flip" style="--d:0.18s">
+                            <div class="cve-flip-inner">
+                                <div class="cve-face cve-front">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker">ToolJet</span>
+                                    <h4 class="cve-title">CVE-2026-137522</h4>
+                                    <p class="cve-class">Unauthenticated draft query execution</p>
+                                    <p class="cve-chips"><span>Fixed 3.21.96-LTS</span><span>CWE-863</span></p>
+                                    <span class="cve-hint" aria-hidden="true">Hover or tap for details</span>
+                                </div>
+                                <div class="cve-face cve-back">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker" aria-hidden="true">ToolJet</span>
+                                    <span class="cve-title cve-title-sm" aria-hidden="true">CVE-2026-137522</span>
+                                    <p>QueryAuthGuard trusted the app&#x27;s public flag without scoping to the released version, so draft queries ran pre-authentication against connected datasources.</p>
+                                    <p class="cve-chips" aria-hidden="true"><span>Fixed 3.21.96-LTS</span><span>CWE-863</span></p>
+                                    <a href="/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/" class="card-link">Read the ToolJet write-up</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="cve-flip" style="--d:0.24s">
+                            <div class="cve-flip-inner">
+                                <div class="cve-face cve-front">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker">Budibase</span>
+                                    <h4 class="cve-title">CVE-2026-137961</h4>
+                                    <p class="cve-class">Filesystem oracle and directory deletion</p>
+                                    <p class="cve-chips"><span>Fixed in 3.51.0</span><span>CWE-22</span></p>
+                                    <span class="cve-hint" aria-hidden="true">Hover or tap for details</span>
+                                </div>
+                                <div class="cve-face cve-back">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker" aria-hidden="true">Budibase</span>
+                                    <span class="cve-title cve-title-sm" aria-hidden="true">CVE-2026-137961</span>
+                                    <p>The workspace create handler trusted body.file.path, giving CREATOR users a filesystem oracle and copy-then-delete of directories holding db.txt.</p>
+                                    <p class="cve-chips" aria-hidden="true"><span>Fixed in 3.51.0</span><span>CWE-22</span></p>
+                                    <a href="/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/" class="card-link">Read the Budibase write-up</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="cve-flip" style="--d:0.30s">
+                            <div class="cve-flip-inner">
+                                <div class="cve-face cve-front">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker">ToolJet</span>
+                                    <h4 class="cve-title">CVE-2026-137963</h4>
+                                    <p class="cve-class">Hard-coded JWT and encryption key</p>
+                                    <p class="cve-chips"><span>Fixed 3.21.96-LTS</span><span>CWE-798</span></p>
+                                    <span class="cve-hint" aria-hidden="true">Hover or tap for details</span>
+                                </div>
+                                <div class="cve-face cve-back">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker" aria-hidden="true">ToolJet</span>
+                                    <span class="cve-title cve-title-sm" aria-hidden="true">CVE-2026-137963</span>
+                                    <p>The Helm chart&#x27;s values.yaml used one public constant as the JWT secret and the AES master key, letting anyone forge sessions and decrypt datasource credentials.</p>
+                                    <p class="cve-chips" aria-hidden="true"><span>Fixed 3.21.96-LTS</span><span>CWE-798</span></p>
+                                    <a href="/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/" class="card-link">Read the ToolJet write-up</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="cve-flip" style="--d:0.36s">
+                            <div class="cve-flip-inner">
+                                <div class="cve-face cve-front">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker">ToolJet</span>
+                                    <h4 class="cve-title">CVE-2026-137964</h4>
+                                    <p class="cve-class">Release workflow command injection</p>
+                                    <p class="cve-chips"><span>Fixed 3.21.96-LTS</span><span>CWE-94</span></p>
+                                    <span class="cve-hint" aria-hidden="true">Hover or tap for details</span>
+                                </div>
+                                <div class="cve-face cve-back">
+                                    <span class="corner tl"></span><span class="corner br"></span>
+                                    <span class="cve-kicker" aria-hidden="true">ToolJet</span>
+                                    <span class="cve-title cve-title-sm" aria-hidden="true">CVE-2026-137964</span>
+                                    <p>The release workflow expanded the pull request title inside a shell step, so a merged PR title ran commands with a cross-repository GITHUB_TOKEN.</p>
+                                    <p class="cve-chips" aria-hidden="true"><span>Fixed 3.21.96-LTS</span><span>CWE-94</span></p>
+                                    <a href="/research/cve-2026-137964-tooljet-release-workflow-command-injection/" class="card-link">Read the ToolJet write-up</a>
                                 </div>
                             </div>
                         </li>

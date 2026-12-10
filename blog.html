@@ -97,24 +97,116 @@
             <div class="wrap">
                 <p class="crumbs mono" data-reveal><a href="/">~</a><span class="sep">/</span><span>blog</span></p>
                 <h1 data-reveal style="--d:.08s"><span class="glitch" data-text="Field Intel">Field Intel</span></h1>
-                <p class="sub" data-reveal style="--d:.16s">Fifty-nine dispatches on AI security, red-teaming AI, AI for defence, vulnerability research and the cybersecurity fundamentals that never go out of style. All by Rajnish Kumar.</p>
+                <p class="sub" data-reveal style="--d:.16s">Sixty-three dispatches on AI security, red-teaming AI, AI for defence, vulnerability research and the cybersecurity fundamentals that never go out of style. All by Rajnish Kumar.</p>
             </div>
         </section>
 
         <section aria-label="Articles">
-            <span class="sec-num" data-parallax="0.06">59</span>
+            <span class="sec-num" data-parallax="0.06">63</span>
             <div class="wrap">
                 <h2 class="sr-only">All dispatches</h2>
                 <div class="blog-filter sticky-filter" role="group" aria-label="Filter articles by category">
-                    <button class="chip" data-cat="all" aria-pressed="true">All <span class="n">59</span></button>
-                    <button class="chip" data-cat="cve" aria-pressed="false">CVE <span class="n">3</span></button>
+                    <button class="chip" data-cat="all" aria-pressed="true">All <span class="n">63</span></button>
+                    <button class="chip" data-cat="cve" aria-pressed="false">CVE <span class="n">7</span></button>
                     <button class="chip" data-cat="ai-security" aria-pressed="false">AI Security <span class="n">14</span></button>
                     <button class="chip" data-cat="testing-ai" aria-pressed="false">Testing AI <span class="n">14</span></button>
                     <button class="chip" data-cat="ai-for-security" aria-pressed="false">AI for Security <span class="n">14</span></button>
                     <button class="chip" data-cat="cyber-defense" aria-pressed="false">Cyber Defence <span class="n">14</span></button>
                 </div>
-                <p class="blog-count" id="blog-count" aria-live="polite">Showing <b>59</b> dispatches</p>
+                <p class="blog-count" id="blog-count" aria-live="polite">Showing <b>63</b> dispatches</p>
                 <div class="grid-3 blog-grid" data-blog-grid>
+                    <div class="flip-card post-flip" data-flip data-cat="cve" data-reveal="zoom">
+                        <div class="flip-inner">
+                            <article class="hud-card red post-card flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-img"><span class="cat-badge">Vulnerability Research</span><img width="1200" height="630" src="/img/blog/cve-2026-137964.webp" alt="" loading="lazy"></div>
+                                <div class="post-body">
+                                    <span class="meta"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 9 min</span>
+                                    <h3>CVE-2026-137964: How a Pull Request Title Became Shell in ToolJet&#x27;s Release Pipeline</h3>
+                                    <span class="flip-hint" aria-hidden="true"></span>
+                                    <a href="/research/cve-2026-137964-tooljet-release-workflow-command-injection/" class="card-link" tabindex="-1" aria-hidden="true">Read dispatch</a>
+                                </div>
+                            </article>
+                            <div class="hud-card red post-card flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-body">
+                                    <span class="meta" aria-hidden="true"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 9 min</span>
+                                    <span class="post-back-title" aria-hidden="true">CVE-2026-137964: How a Pull Request Title Became Shell in ToolJet&#x27;s Release Pipeline</span>
+                                    <p>Breakdown of CVE-2026-137964: ToolJet&#x27;s release workflow expanded the PR title inside a run block, turning a merged title into commands with a cross-repo token. Fixed in 3.21.96-LTS.</p>
+                                    <a href="/research/cve-2026-137964-tooljet-release-workflow-command-injection/" class="card-link stretch">Read dispatch</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card post-flip" data-flip data-cat="cve" data-reveal="zoom">
+                        <div class="flip-inner">
+                            <article class="hud-card cyan post-card flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-img"><span class="cat-badge">Vulnerability Research</span><img width="1200" height="630" src="/img/blog/cve-2026-137963.webp" alt="" loading="lazy"></div>
+                                <div class="post-body">
+                                    <span class="meta"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 9 min</span>
+                                    <h3>CVE-2026-137963: The Public Key That Signed Every ToolJet Helm Session</h3>
+                                    <span class="flip-hint" aria-hidden="true"></span>
+                                    <a href="/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/" class="card-link" tabindex="-1" aria-hidden="true">Read dispatch</a>
+                                </div>
+                            </article>
+                            <div class="hud-card cyan post-card flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-body">
+                                    <span class="meta" aria-hidden="true"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 9 min</span>
+                                    <span class="post-back-title" aria-hidden="true">CVE-2026-137963: The Public Key That Signed Every ToolJet Helm Session</span>
+                                    <p>Breakdown of CVE-2026-137963: ToolJet&#x27;s Helm chart shipped one static value as both JWT secret and encryption key, so anyone could forge sessions and decrypt credentials. Fixed in 3.21.96-LTS.</p>
+                                    <a href="/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/" class="card-link stretch">Read dispatch</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card post-flip" data-flip data-cat="cve" data-reveal="zoom">
+                        <div class="flip-inner">
+                            <article class="hud-card red post-card flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-img"><span class="cat-badge">Vulnerability Research</span><img width="1200" height="630" src="/img/blog/cve-2026-137522.webp" alt="" loading="lazy"></div>
+                                <div class="post-body">
+                                    <span class="meta"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 8 min</span>
+                                    <h3>CVE-2026-137522: Running ToolJet&#x27;s Unpublished Queries Without Logging In</h3>
+                                    <span class="flip-hint" aria-hidden="true"></span>
+                                    <a href="/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/" class="card-link" tabindex="-1" aria-hidden="true">Read dispatch</a>
+                                </div>
+                            </article>
+                            <div class="hud-card red post-card flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-body">
+                                    <span class="meta" aria-hidden="true"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 8 min</span>
+                                    <span class="post-back-title" aria-hidden="true">CVE-2026-137522: Running ToolJet&#x27;s Unpublished Queries Without Logging In</span>
+                                    <p>Breakdown of CVE-2026-137522: ToolJet&#x27;s QueryAuthGuard checked whether an app was public, not whether the query was released, so draft queries ran unauthenticated. Fixed in 3.21.96-LTS.</p>
+                                    <a href="/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/" class="card-link stretch">Read dispatch</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card post-flip" data-flip data-cat="cve" data-reveal="zoom">
+                        <div class="flip-inner">
+                            <article class="hud-card cyan post-card flip-face flip-front">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-img"><span class="cat-badge">Vulnerability Research</span><img width="1200" height="630" src="/img/blog/cve-2026-137961.webp" alt="" loading="lazy"></div>
+                                <div class="post-body">
+                                    <span class="meta"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 9 min</span>
+                                    <h3>CVE-2026-137961: How a Budibase Workspace Import Probes, Copies and Deletes Server Paths</h3>
+                                    <span class="flip-hint" aria-hidden="true"></span>
+                                    <a href="/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/" class="card-link" tabindex="-1" aria-hidden="true">Read dispatch</a>
+                                </div>
+                            </article>
+                            <div class="hud-card cyan post-card flip-face flip-back">
+                                <span class="corner tl"></span><span class="corner br"></span>
+                                <div class="post-body">
+                                    <span class="meta" aria-hidden="true"><b>VANTIXIA RESEARCH</b> &middot; 10 Dec 2026 &middot; 9 min</span>
+                                    <span class="post-back-title" aria-hidden="true">CVE-2026-137961: How a Budibase Workspace Import Probes, Copies and Deletes Server Paths</span>
+                                    <p>Breakdown of CVE-2026-137961: Budibase&#x27;s workspace create handler trusted body.file.path, giving CREATOR users a filesystem oracle plus copy-and-delete of directories holding db.txt. Fixed in 3.51.0.</p>
+                                    <a href="/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/" class="card-link stretch">Read dispatch</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                     <div class="flip-card post-flip" data-flip data-cat="cve" data-reveal="zoom">
                         <div class="flip-inner">
                             <article class="hud-card red post-card flip-face flip-front">
