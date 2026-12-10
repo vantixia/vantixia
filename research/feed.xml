@@ -26,8 +26,40 @@
     <copyright>Vantixia</copyright>
     <managingEditor>info@vantixia.in (Rajnish Kumar)</managingEditor>
     <webMaster>info@vantixia.in (Rajnish Kumar)</webMaster>
-    <lastBuildDate>Tue, 10 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>CVE-2026-137964: How a Pull Request Title Became Shell in ToolJet's Release Pipeline</title>
+      <link>https://vantixia.in/research/cve-2026-137964-tooljet-release-workflow-command-injection/</link>
+      <guid isPermaLink="true">https://vantixia.in/research/cve-2026-137964-tooljet-release-workflow-command-injection/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Rajnish Kumar</dc:creator>
+      <description>ToolJet's release workflow pasted the pull request title into a shell run block, so a merged title executed commands holding a token that could merge into other ToolJet repositories. Coordinated disclosure, fixed in 3.21.96-LTS.</description>
+    </item>
+    <item>
+      <title>CVE-2026-137963: The Public Key That Signed Every ToolJet Helm Session</title>
+      <link>https://vantixia.in/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/</link>
+      <guid isPermaLink="true">https://vantixia.in/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Rajnish Kumar</dc:creator>
+      <description>ToolJet's Helm chart shipped one public constant as both the JWT signing secret and the encryption master key, so anyone could forge any user's session and decrypt stored datasource credentials. Coordinated disclosure, fixed in 3.21.96-LTS.</description>
+    </item>
+    <item>
+      <title>CVE-2026-137522: Running ToolJet's Unpublished Queries Without Logging In</title>
+      <link>https://vantixia.in/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/</link>
+      <guid isPermaLink="true">https://vantixia.in/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Rajnish Kumar</dc:creator>
+      <description>ToolJet's QueryAuthGuard checked whether an app was public but not whether a query belonged to its released version, so unpublished draft queries ran against live datasources without a login. Coordinated disclosure, fixed in 3.21.96-LTS.</description>
+    </item>
+    <item>
+      <title>CVE-2026-137961: How a Budibase Workspace Import Probes, Copies and Deletes Server Paths</title>
+      <link>https://vantixia.in/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/</link>
+      <guid isPermaLink="true">https://vantixia.in/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Rajnish Kumar</dc:creator>
+      <description>Budibase's workspace create handler took an internal import path from the request body, giving CREATOR users a filesystem oracle plus copy-then-delete of directories holding db.txt. Coordinated disclosure, fixed in 3.51.0.</description>
+    </item>
     <item>
       <title>CVE-2026-124428: How a Craft CMS Icon Endpoint Reads Files Off the Server</title>
       <link>https://vantixia.in/research/cve-2026-124428-craft-cms-icon-svg-arbitrary-file-read/</link>

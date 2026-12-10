@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://vantixia.in/blog.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -322,7 +322,7 @@
   </url>
   <url>
     <loc>https://vantixia.in/research/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -379,6 +379,26 @@
     <loc>https://vantixia.in/terms/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vantixia.in/research/cve-2026-137964-tooljet-release-workflow-command-injection/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vantixia.in/research/cve-2026-137963-tooljet-helm-hardcoded-jwt-encryption-keys/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vantixia.in/research/cve-2026-137522-tooljet-unauthenticated-draft-query-execution/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vantixia.in/research/cve-2026-137961-budibase-filesystem-oracle-directory-deletion/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://vantixia.in/research/cve-2026-124428-craft-cms-icon-svg-arbitrary-file-read/</loc>

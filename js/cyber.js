@@ -382,33 +382,74 @@
     }
   }
 
-  /* ---------- blog category filter ---------- */
+  /* ---------- blog category filter + 3x3 pages ----------
+     Filtering picks the matching cards; paging then shows nine of those at
+     a time. Every card stays in the HTML, so crawlers still see all posts.
+     The hash keeps the category (#cve) and page (#cve/2) shareable. */
   var filterBar = document.querySelector(".blog-filter");
   if (filterBar) {
+    var PER_PAGE = 9;
     var chips = Array.prototype.slice.call(filterBar.querySelectorAll(".chip"));
-    var cards = Array.prototype.slice.call(document.querySelectorAll(".post-card"));
+    var grid = document.querySelector("[data-blog-grid]");
+    var cards = Array.prototype.slice.call((grid || document).querySelectorAll(".post-flip, .post-card:not(.flip-face)"));
     var countEl = document.getElementById("blog-count");
-    var applyFilter = function (cat) {
-      var shown = 0;
-      cards.forEach(function (card) {
-        var match = cat === "all" || card.getAttribute("data-cat") === cat;
-        card.classList.toggle("is-hidden", !match);
-        if (match) shown++;
+    var pager = document.querySelector("[data-blog-pager]");
+    var state = { cat: "all", page: 1 };
+    var render = function (scroll) {
+      var matches = cards.filter(function (card) {
+        return state.cat === "all" || card.getAttribute("data-cat") === state.cat;
       });
+      var pages = Math.max(1, Math.ceil(matches.length / PER_PAGE));
+      if (state.page > pages) state.page = pages;
+      var first = (state.page - 1) * PER_PAGE;
+      cards.forEach(function (card) { card.classList.add("is-hidden"); card.classList.remove("is-flipped"); });
+      matches.slice(first, first + PER_PAGE).forEach(function (card) { card.classList.remove("is-hidden"); });
       chips.forEach(function (c) {
-        c.setAttribute("aria-pressed", c.getAttribute("data-cat") === cat ? "true" : "false");
+        c.setAttribute("aria-pressed", c.getAttribute("data-cat") === state.cat ? "true" : "false");
       });
-      if (countEl) countEl.innerHTML = "Showing <b>" + shown + "</b> dispatch" + (shown === 1 ? "" : "es");
+      if (countEl) {
+        var last = Math.min(first + PER_PAGE, matches.length);
+        countEl.innerHTML = matches.length > PER_PAGE
+          ? "Showing <b>" + (first + 1) + "&ndash;" + last + "</b> of <b>" + matches.length + "</b> dispatches"
+          : "Showing <b>" + matches.length + "</b> dispatch" + (matches.length === 1 ? "" : "es");
+      }
+      if (pager) {
+        pager.innerHTML = "";
+        pager.hidden = pages < 2;
+        var addBtn = function (label, page, opts) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "pg" + (opts && opts.cls ? " " + opts.cls : "");
+          b.innerHTML = label;
+          if (opts && opts.aria) b.setAttribute("aria-label", opts.aria);
+          if (page === state.page && !(opts && opts.nav)) b.setAttribute("aria-current", "page");
+          if (opts && opts.off) b.setAttribute("aria-disabled", "true");
+          b.addEventListener("click", function () {
+            if (b.getAttribute("aria-disabled") === "true" || page === state.page) return;
+            state.page = page; render(true);
+          });
+          pager.appendChild(b);
+        };
+        addBtn("&lsaquo; Prev", state.page - 1, { nav: true, cls: "pg-nav", aria: "Previous page", off: state.page === 1 });
+        for (var i = 1; i <= pages; i++) addBtn(String(i), i, { aria: "Page " + i });
+        addBtn("Next &rsaquo;", state.page + 1, { nav: true, cls: "pg-nav", aria: "Next page", off: state.page === pages });
+      }
       try {
-        history.replaceState(null, "", cat === "all" ? location.pathname : location.pathname + "#" + cat);
+        var h = state.cat === "all" && state.page === 1 ? "" : "#" + state.cat + (state.page > 1 ? "/" + state.page : "");
+        history.replaceState(null, "", location.pathname + h);
       } catch (e) { /* ignore */ }
+      if (scroll) {
+        var top = filterBar.getBoundingClientRect().top + window.pageYOffset - 100;
+        window.scrollTo({ top: top, behavior: reduceMotion ? "auto" : "smooth" });
+      }
     };
     chips.forEach(function (c) {
-      c.addEventListener("click", function () { applyFilter(c.getAttribute("data-cat")); });
+      c.addEventListener("click", function () { state.cat = c.getAttribute("data-cat"); state.page = 1; render(false); });
     });
-    var initial = (location.hash || "").replace("#", "");
-    var valid = chips.some(function (c) { return c.getAttribute("data-cat") === initial; });
-    applyFilter(valid ? initial : "all");
+    var parts = (location.hash || "").replace("#", "").split("/");
+    if (chips.some(function (c) { return c.getAttribute("data-cat") === parts[0]; })) state.cat = parts[0];
+    state.page = Math.max(1, parseInt(parts[1], 10) || 1);
+    render(false);
   }
 
   /* ---------- footer year ---------- */
@@ -710,5 +751,20 @@
     rail.addEventListener("scroll", syncNav, { passive: true });
     window.addEventListener("resize", syncNav);
     syncNav();
+  });
+  /* ---------- flip cards (guarantees, services, about, research, blog) ----------
+     Hover and keyboard focus flip them in CSS; on touch a tap toggles
+     .is-flipped, one card open at a time. Esc closes. */
+  var flips = document.querySelectorAll("[data-flip]");
+  flips.forEach(function (card) {
+    card.addEventListener("click", function (ev) {
+      if (finePointer.matches || ev.target.closest("a")) return;
+      var open = !card.classList.contains("is-flipped");
+      flips.forEach(function (c) { c.classList.remove("is-flipped"); });
+      if (open) card.classList.add("is-flipped");
+    });
+    card.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") { card.classList.remove("is-flipped"); card.blur(); }
+    });
   });
 })();
