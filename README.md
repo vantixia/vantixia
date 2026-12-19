@@ -2,7 +2,7 @@
   Vantixia Cybersecurity profile README.
   Every visual below is a hand-built animated SVG in ./assets. No third-party image services,
   no trackers, no JavaScript. Rebuild with: python3 tools/build\_assets.py
-
+-->
 <a href="https://vantixia.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
