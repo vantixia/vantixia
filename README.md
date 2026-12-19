@@ -1,8 +1,9 @@
 <!--
   Vantixia Cybersecurity profile README.
   Every visual below is a hand-built animated SVG in ./assets. No third-party image services,
-  no trackers, no JavaScript. Rebuild with: python3 tools/build\_assets.py
+  no trackers, no JavaScript. Rebuild with: python3 tools/build_assets.py
 -->
+
 <a href="https://vantixia.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
@@ -11,14 +12,7 @@
   </picture>
 </a>
 
-<p align="center">
-  <a href="https://vantixia.in"><kbd> vantixia.in </kbd></a>\&nbsp;
-  <a href="https://cal.com/vantixia/scoping-call-vantixia"><kbd> book a 20 min scoping call </kbd></a>\&nbsp;
-  <a href="https://vantixia.in/security-policy/"><kbd> security policy </kbd></a>\&nbsp;
-  <a href="https://www.linkedin.com/company/vantixiasec"><kbd> linkedin </kbd></a>\&nbsp;
-  <a href="https://x.com/vantixiasec"><kbd> x </kbd></a>\&nbsp;
-  <a href="https://www.youtube.com/@VANTIXIASEC"><kbd> youtube </kbd></a>
-</p>
+<p align="center"><a href="https://vantixia.in"><b>vantixia.in</b></a> &nbsp;·&nbsp; <a href="https://cal.com/vantixia/scoping-call-vantixia"><b>book a 20 min scoping call</b></a> &nbsp;·&nbsp; <a href="https://vantixia.in/security-policy/"><b>security policy</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/vantixiasec"><b>linkedin</b></a> &nbsp;·&nbsp; <a href="https://x.com/vantixiasec"><b>x</b></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@VANTIXIASEC"><b>youtube</b></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
@@ -27,14 +21,14 @@
 </picture>
 
 ```console
-ops@vantixia:\~$ whoami --verbose
+ops@vantixia:~$ whoami --verbose
   entity     Vantixia Cybersecurity  (formerly CyberXield)
   base       Delhi, India  ·  IST (UTC+5:30)
   mission    Red team GenAI, RAG and agentic systems, and test the web apps,
              APIs and mobile apps around them, before an attacker does.
   method     Automated scanning for breadth. Manual exploitation for depth.
              Every finding ships with a reproducible proof of concept.
-  status     \[●] ACCEPTING SCOPING CALLS
+  status     ● ACCEPTING SCOPING CALLS
 ```
 
 <picture>
@@ -49,7 +43,7 @@ ops@vantixia:\~$ whoami --verbose
   <img alt="What we throw at your AI: prompt injection, RAG poisoning, excessive agency and data leakage, tested across guardrails, the LLM, the RAG store, tools and agents, and output. Findings mapped to OWASP Top 10 for LLM Applications (2026), OWASP Top 10 for Agentic Applications, MITRE ATLAS, NIST AI RMF, EU AI Act and ISO/IEC 42001." src="./assets/ai-redteam-dark.svg" width="100%">
 </picture>
 
-> \*\*Your model is the newest door into your business.\*\* We attack it the way a motivated adversary would: through the prompt, through the documents it retrieves, through the tools it is allowed to call, and through everything it says back. GenAI engagements run 1 to 4 weeks and include three free retests.
+> **Your model is the newest door into your business.** We attack it the way a motivated adversary would: through the prompt, through the documents it retrieves, through the tools it is allowed to call, and through everything it says back. GenAI engagements run 1 to 4 weeks and include three free retests.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/services-dark.svg">
@@ -72,15 +66,15 @@ ops@vantixia:\~$ whoami --verbose
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/frameworks-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/frameworks-light.svg">
-  <img alt="Frameworks and standards: OWASP Top 10, ASVS, WSTG, API Top 10, LLM Top 10 (2026), Agentic Top 10, Mobile Top 10, MASVS and MASTG, NIST, NIST AI RMF, CIS Benchmarks, MITRE ATT\&CK, MITRE ATLAS, PTES, EU AI Act, ISO/IEC 42001." src="./assets/frameworks-dark.svg" width="100%">
+  <img alt="Frameworks and standards: OWASP Top 10, ASVS, WSTG, API Top 10, LLM Top 10 (2026), Agentic Top 10, Mobile Top 10, MASVS and MASTG, NIST, NIST AI RMF, CIS Benchmarks, MITRE ATT&CK, MITRE ATLAS, PTES, EU AI Act, ISO/IEC 42001." src="./assets/frameworks-dark.svg" width="100%">
 </picture>
 
-### `$ ls \~/open-source`
+### `$ ls ~/open-source`
 
-|Repository|What it is|
-|-|-|
-|[**windows-control-mcp**](https://github.com/vantixia/windows-control-mcp)|Windows desktop control MCP server for Claude Code: screen, mouse, keyboard, UI Automation, with a kill switch.|
-|[**vantixia-tech**](https://github.com/vantixia/vantixia-tech)|Website for Vantixia Technologies.|
+| Repository | What it is |
+| :-- | :-- |
+| [**windows-control-mcp**](https://github.com/vantixia/windows-control-mcp) | Windows desktop control MCP server for Claude Code: screen, mouse, keyboard, UI Automation, with a kill switch. |
+| [**vantixia-tech**](https://github.com/vantixia/vantixia-tech) | Website for Vantixia Technologies. |
 
 ### `$ ./engage.sh`
 
@@ -93,11 +87,11 @@ Everything runs under NDA. Found something in our own assets? See the [security 
 <details>
 <summary><b>Text version of the graphics</b></summary>
 
-**Services.** GenAI, Agentic AI \& LLM Red Teaming · Web Application \& API Penetration Testing · Network \& IT Infrastructure VAPT · Mobile App Penetration Testing (Android \& iOS, OWASP MASVS) · Social Engineering Assessments · Secure Source Code Review · Cloud Configuration Audits (AWS, Azure, GCP, CIS) · Corporate Security Training.
+**Services.** GenAI, Agentic AI & LLM Red Teaming · Web Application & API Penetration Testing · Network & IT Infrastructure VAPT · Mobile App Penetration Testing (Android & iOS, OWASP MASVS) · Social Engineering Assessments · Secure Source Code Review · Cloud Configuration Audits (AWS, Azure, GCP, CIS) · Corporate Security Training.
 
 **Doctrine.** We map your entire attack surface. We break what automated scanners quietly miss. We prove every finding with a working PoC. We stay until every gap is closed and retested.
 
-**Engagement.** Recon \& Scoping → Scenario Building → Unified Assessment → Actionable Report → Retest \& Attest (three free retests, then an attestation letter).
+**Engagement.** Recon & Scoping → Scenario Building → Unified Assessment → Actionable Report → Retest & Attest (three free retests, then an attestation letter).
 
 **Published CVEs.**
 CVE-2026-100682 (Budibase, arbitrary file write to RCE, fixed in 3.45.0) ·
@@ -114,6 +108,6 @@ CVE-2026-137964 (ToolJet, release workflow command injection, fixed in 3.21.96-L
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-    <img alt="Assume breach. Verify everything. Delhi, India. #security\_matters" src="./assets/footer-dark.svg" width="100%">
+    <img alt="Assume breach. Verify everything. Delhi, India. #security_matters" src="./assets/footer-dark.svg" width="100%">
   </picture>
 </a>
