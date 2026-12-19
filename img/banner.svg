@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="55%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#9f1239" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#fb7185" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1200" height="260" fill="url(#bg)" />
+
+  
+  <path d="M0,210 C300,260 900,160 1200,215 L1200,260 L0,260 Z" fill="#0d1117" opacity="0.65" />
+  <path d="M0,225 C350,265 850,185 1200,230 L1200,260 L0,260 Z" fill="#0d1117" />
+
+  
+  <rect width="1200" height="4" fill="url(#accent)" />
+
+  
+  <text x="600" y="112" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="3">
+    VANTIXIA CYBERSECURITY
+  </text>
+
+  
+  <text x="600" y="156" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="1.2">
+    Adversarial &amp; Offensive Security Practice
+  </text>
+</svg>
