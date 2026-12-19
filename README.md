@@ -12,7 +12,14 @@
   </picture>
 </a>
 
-<p align="center"><a href="https://vantixia.in"><b>vantixia.in</b></a> &nbsp;·&nbsp; <a href="https://cal.com/vantixia/scoping-call-vantixia"><b>book a 20 min scoping call</b></a> &nbsp;·&nbsp; <a href="https://vantixia.in/security-policy/"><b>security policy</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/vantixiasec"><b>linkedin</b></a> &nbsp;·&nbsp; <a href="https://x.com/vantixiasec"><b>x</b></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@VANTIXIASEC"><b>youtube</b></a></p>
+<p align="center">
+<a href="https://vantixia.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-site-light.svg"><img alt="vantixia.in" src="./assets/btn-site-dark.svg" height="36"></picture></a>&nbsp;
+<a href="https://cal.com/vantixia/scoping-call-vantixia"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-call-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-call-light.svg"><img alt="book a scoping call" src="./assets/btn-call-dark.svg" height="36"></picture></a>&nbsp;
+<a href="https://vantixia.in/security-policy/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-policy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-policy-light.svg"><img alt="security policy" src="./assets/btn-policy-dark.svg" height="36"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/company/vantixiasec"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img alt="linkedin" src="./assets/btn-linkedin-dark.svg" height="36"></picture></a>&nbsp;
+<a href="https://x.com/vantixiasec"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg"><img alt="x" src="./assets/btn-x-dark.svg" height="36"></picture></a>&nbsp;
+<a href="https://www.youtube.com/@VANTIXIASEC"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-youtube-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-youtube-light.svg"><img alt="youtube" src="./assets/btn-youtube-dark.svg" height="36"></picture></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
