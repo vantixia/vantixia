@@ -1,6 +1,6 @@
 <!-- ==================== ANIMATED HERO BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:e11d48&height=200&section=header&text=VANTIXIA%20CYBERSECURITY&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Adversarial%20%26%20Offensive%20Security%20Practice&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Vantixia Cybersecurity Banner" />
+  <img src="./img/banner.svg" width="100%" alt="Vantixia Cybersecurity Banner" />
 </div>
 
 <!-- ==================== TYPING TERMINAL SUBTITLE ==================== -->
@@ -28,7 +28,6 @@
 ```console
 root@vantixia:~# whoami --verbose
 > Entity:      Vantixia Cybersecurity (vantixia.in)
-> Heritage:    Formerly CyberXield
 > Mission:     Breaking AI systems, agentic pipelines, and critical infrastructure
                before adversaries do — with zero fluff and high-signal reporting.
 > Status:      [●] ACCEPTING SCOPING CALLS
